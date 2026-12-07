@@ -1,0 +1,22 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+--Proje Amacı A ve B girislerini butonlara göre and,or,nor gibi kapılarla lojik islemlere sokmak...
+entity mod_Calc is
+generic ( --Katmalı Sistemlerin Tasarımında Portlardan Önce Tanımlama yapmak icin Kullanılır
+        N : integer := 16
+);
+    Port ( 
+			  A_mod , B_mod 	: in STD_LOGIC_VECTOR(N-1 downto 0);		
+           C_mod			   : out STD_LOGIC_VECTOR(N-1 downto 0)		
+         );
+end mod_Calc;
+
+architecture Behavioral of mod_Calc is
+begin
+
+	  C_mod	<= A_mod mod B_mod ;
+  
+
+
+end Behavioral;

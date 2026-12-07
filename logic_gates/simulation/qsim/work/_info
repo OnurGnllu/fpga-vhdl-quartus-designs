@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Kisisel\Belgelerim\Yazilimlar\GomuluKodCalismalarim\FPGA\logic_gates\simulation\qsim
+vlogic_gates
+Z1 !s100 3Ll>jaT:X;CX8V1o:TFB?1
+Z2 IXQAPa5Ng6G<zn@SU@FO0^0
+Z3 V<CHn^<M:=c@nVBi6b;J[12
+Z4 dC:\Kisisel\Belgelerim\Yazilimlar\GomuluKodCalismalarim\FPGA\logic_gates\simulation\qsim
+Z5 w1704106447
+Z6 8logic_gates.vo
+Z7 Flogic_gates.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|logic_gates.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1704106447.789000
+Z12 !s107 logic_gates.vo|
+!s101 -O0
+vlogic_gates_vlg_check_tst
+!i10b 1
+Z13 !s100 kh7PcFT[PjMlY00eIJn]_2
+Z14 I6VYEaZW?33:2A;Pmz9ShN3
+Z15 VQE7NJ:]z]0EYFM]DNX;hW2
+R4
+Z16 w1704106446
+Z17 8logic_gates.vwf.vt
+Z18 Flogic_gates.vwf.vt
+L0 65
+R8
+r1
+!s85 0
+31
+Z19 !s108 1704106447.805000
+Z20 !s107 logic_gates.vwf.vt|
+Z21 !s90 -work|work|logic_gates.vwf.vt|
+!s101 -O0
+R10
+vlogic_gates_vlg_sample_tst
+!i10b 1
+Z22 !s100 NW4MoK72R`NC5Ki5eJi`i0
+Z23 I^d1?G68bAl3eGjI]Y4;lM3
+Z24 VNke]j@k<mg<@9BRI:hEa`1
+R4
+R16
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+vlogic_gates_vlg_vec_tst
+!i10b 1
+!s100 V;ihUeN<@8E@W@aQEYWeI0
+I6<;CB[i@HZkY:jEimfz9X0
+Z25 ViJ1i?9mPkfO3b<n^=fdaD0
+R4
+R16
+R17
+R18
+Z26 L0 161
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10

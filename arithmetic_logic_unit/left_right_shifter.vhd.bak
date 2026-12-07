@@ -1,0 +1,22 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+--Proje Amacı A ve B girislerini butonlara göre and,or,nor gibi kapılarla lojik islemlere sokmak...
+entity shifter is
+    Port ( 	
+           A_shifted			: out STD_LOGIC_VECTOR(N-1 downto 0);
+			 
+         );
+end shifter;
+
+architecture Behavioral of shifter is
+
+			signal side_selector : integer;
+begin
+     
+	  
+	  C_nor 	<= A_nor sll 1;  --shift left logic
+  
+
+
+end Behavioral;

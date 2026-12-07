@@ -1,0 +1,51 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.NUMERIC_STD.ALL;
+
+-- Proje Amacı 16 Bitlik ALU Yapmak
+
+entity arithmetic_logic_unit is
+    generic ( --Katmalı Sistemlerin Tasarımında Portlardan Önce Tanımlama yapmak icin Kullanılır
+        N : integer := 16
+    );
+    Port ( 
+        A : in 	STD_LOGIC_VECTOR(N-1 downto 0); --:= "1010101010101010";  -- 10101010
+        B : in 	STD_LOGIC_VECTOR(N-1 downto 0); --:= "1100110011001100";  -- 11001100
+        C : out 	STD_LOGIC_VECTOR(N-1 downto 0) 
+    );
+end arithmetic_logic_unit;
+
+architecture Behavioral of arithmetic_logic_unit is
+    signal operation_type : STD_LOGIC_VECTOR(3 downto 0) :="0000";
+    
+
+begin
+	 
+    process (A, B, operation_type)
+    begin
+        if 	  (operation_type = "0000") then -- Zero Operant
+            C <= (others => '0'); --tum bitler sıfır
+        elsif (operation_type = "0001") then -- Summation
+            C <= STD_LOGIC_VECTOR(unsigned(A) + unsigned(B));
+        elsif (operation_type = "0010") then -- Substraction
+            C <= STD_LOGIC_VECTOR(unsigned(A) - unsigned(B));
+        elsif (operation_type = "0011") then -- Multiplication
+         -- C <= STD_LOGIC_VECTOR(unsigned(A) * unsigned(B));
+		      C <= STD_LOGIC_VECTOR(to_unsigned((to_integer(unsigned(A)) * to_integer(unsigned(B))),16)) ;		
+        elsif (operation_type = "0100") then -- Division
+         -- C <= STD_LOGIC_VECTOR(unsigned(A) / unsigned(B));
+				C <= STD_LOGIC_VECTOR(to_unsigned((to_integer(unsigned(A)) / to_integer(unsigned(B))),16)) ;	
+        elsif (operation_type = "0101") then -- AND GATE
+            C <= A and B ;
+        elsif (operation_type = "0110") then -- OR GATE
+            C <= A or B ;
+        elsif (operation_type = "0111") then -- Inversion Output
+            C <= not A;
+--		  elsif (operation_type = "1000") then -- shift left logical
+--          C <= A sll 1;
+--		  elsif (operation_type = "1001") then -- shift right logical
+--          C <= A srl 1;
+        end if;
+		  
+    end process;
+end Behavioral;

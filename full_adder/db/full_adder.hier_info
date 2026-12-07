@@ -1,0 +1,26 @@
+|full_adder
+A_input => half_adder:half1.A_input1
+B_input => half_adder:half1.B_input1
+C_input => half_adder:half2.B_input1
+Sum_output <= half_adder:half2.Carry_output1
+Carry_output <= Carry_output.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|full_adder|half_adder:half1
+A_input1 => Sum_output1.IN0
+A_input1 => Carry_output1.IN0
+B_input1 => Sum_output1.IN1
+B_input1 => Carry_output1.IN1
+Sum_output1 <= Sum_output1.DB_MAX_OUTPUT_PORT_TYPE
+Carry_output1 <= Carry_output1.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|full_adder|half_adder:half2
+A_input1 => Sum_output1.IN0
+A_input1 => Carry_output1.IN0
+B_input1 => Sum_output1.IN1
+B_input1 => Carry_output1.IN1
+Sum_output1 <= Sum_output1.DB_MAX_OUTPUT_PORT_TYPE
+Carry_output1 <= Carry_output1.DB_MAX_OUTPUT_PORT_TYPE
+
+

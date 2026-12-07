@@ -1,0 +1,16 @@
+vendor_name = ModelSim
+source_file = 1, C:/Kisisel/Belgelerim/Yazilimlar/GomuluKodCalismalarim/FPGA/full_adder/half_adder.vhd
+source_file = 1, C:/Kisisel/Belgelerim/Yazilimlar/GomuluKodCalismalarim/FPGA/full_adder/full_adder.vhd
+source_file = 1, C:/Kisisel/Belgelerim/Yazilimlar/GomuluKodCalismalarim/FPGA/full_adder/db/full_adder.cbx.xml
+source_file = 1, c:/altera/13.1/quartus/libraries/vhdl/ieee/prmtvs_b.vhd
+source_file = 1, c:/altera/13.1/quartus/libraries/vhdl/ieee/prmtvs_p.vhd
+source_file = 1, c:/altera/13.1/quartus/libraries/vhdl/ieee/timing_b.vhd
+source_file = 1, c:/altera/13.1/quartus/libraries/vhdl/ieee/timing_p.vhd
+design_name = full_adder
+instance = comp, \Sum_output~output\, Sum_output~output, full_adder, 1
+instance = comp, \Carry_output~output\, Carry_output~output, full_adder, 1
+instance = comp, \B_input~input\, B_input~input, full_adder, 1
+instance = comp, \A_input~input\, A_input~input, full_adder, 1
+instance = comp, \C_input~input\, C_input~input, full_adder, 1
+instance = comp, \half2|Carry_output1\, half2|Carry_output1, full_adder, 1
+instance = comp, \Carry_output~0\, Carry_output~0, full_adder, 1

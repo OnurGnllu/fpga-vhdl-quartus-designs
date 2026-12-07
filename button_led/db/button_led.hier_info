@@ -1,0 +1,19 @@
+|button_led
+button1 => ~NO_FANOUT~
+button2 => ~NO_FANOUT~
+button_all[5] => ~NO_FANOUT~
+button_all[4] => ~NO_FANOUT~
+button_all[3] => ~NO_FANOUT~
+button_all[2] => ~NO_FANOUT~
+button_all[1] => ~NO_FANOUT~
+button_all[0] => ~NO_FANOUT~
+led1 <= led1.DB_MAX_OUTPUT_PORT_TYPE
+led2 <= comb.DB_MAX_OUTPUT_PORT_TYPE
+led_all[5] <= <GND>
+led_all[4] <= <VCC>
+led_all[3] <= <VCC>
+led_all[2] <= <GND>
+led_all[1] <= <VCC>
+led_all[0] <= <GND>
+
+

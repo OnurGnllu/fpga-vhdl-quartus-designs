@@ -1,0 +1,174 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus II 64-Bit"
+// VERSION "Version 13.1.0 Build 162 10/23/2013 SJ Web Edition"
+
+// DATE "01/01/2024 13:54:07"
+
+// 
+// Device: Altera EP4CE22F17C8 Package FBGA256
+// 
+
+// 
+// This Verilog file should be used for ModelSim-Altera (Verilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module logic_gates (
+	A_input,
+	B_input,
+	C_output,
+	button_and,
+	button_or,
+	button_nor);
+input 	A_input;
+input 	B_input;
+output 	C_output;
+input 	button_and;
+input 	button_or;
+input 	button_nor;
+
+// Design Ports Information
+// C_output	=>  Location: PIN_L3,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// button_or	=>  Location: PIN_N2,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// button_nor	=>  Location: PIN_N1,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// button_and	=>  Location: PIN_J1,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// A_input	=>  Location: PIN_P2,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// B_input	=>  Location: PIN_B3,	 I/O Standard: 2.5 V,	 Current Strength: Default
+
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+wire \C_output~output_o ;
+wire \button_nor~input_o ;
+wire \button_or~input_o ;
+wire \button_and~input_o ;
+wire \A_input~input_o ;
+wire \B_input~input_o ;
+wire \C_output~0_combout ;
+wire \C_output~1_combout ;
+
+
+// Location: IOOBUF_X0_Y10_N23
+cycloneive_io_obuf \C_output~output (
+	.i(\C_output~1_combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\C_output~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \C_output~output .bus_hold = "false";
+defparam \C_output~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y7_N1
+cycloneive_io_ibuf \button_nor~input (
+	.i(button_nor),
+	.ibar(gnd),
+	.o(\button_nor~input_o ));
+// synopsys translate_off
+defparam \button_nor~input .bus_hold = "false";
+defparam \button_nor~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y8_N22
+cycloneive_io_ibuf \button_or~input (
+	.i(button_or),
+	.ibar(gnd),
+	.o(\button_or~input_o ));
+// synopsys translate_off
+defparam \button_or~input .bus_hold = "false";
+defparam \button_or~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y15_N8
+cycloneive_io_ibuf \button_and~input (
+	.i(button_and),
+	.ibar(gnd),
+	.o(\button_and~input_o ));
+// synopsys translate_off
+defparam \button_and~input .bus_hold = "false";
+defparam \button_and~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y4_N15
+cycloneive_io_ibuf \A_input~input (
+	.i(A_input),
+	.ibar(gnd),
+	.o(\A_input~input_o ));
+// synopsys translate_off
+defparam \A_input~input .bus_hold = "false";
+defparam \A_input~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X3_Y34_N1
+cycloneive_io_ibuf \B_input~input (
+	.i(B_input),
+	.ibar(gnd),
+	.o(\B_input~input_o ));
+// synopsys translate_off
+defparam \B_input~input .bus_hold = "false";
+defparam \B_input~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y8_N0
+cycloneive_lcell_comb \C_output~0 (
+// Equation(s):
+// \C_output~0_combout  = (\A_input~input_o  & ((\B_input~input_o ) # (!\button_and~input_o ))) # (!\A_input~input_o  & (!\button_and~input_o  & \B_input~input_o ))
+
+	.dataa(gnd),
+	.datab(\A_input~input_o ),
+	.datac(\button_and~input_o ),
+	.datad(\B_input~input_o ),
+	.cin(gnd),
+	.combout(\C_output~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \C_output~0 .lut_mask = 16'hCF0C;
+defparam \C_output~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y8_N10
+cycloneive_lcell_comb \C_output~1 (
+// Equation(s):
+// \C_output~1_combout  = (\button_or~input_o  & (((\C_output~0_combout )))) # (!\button_or~input_o  & ((\button_and~input_o  & ((\C_output~0_combout ))) # (!\button_and~input_o  & (\button_nor~input_o  & !\C_output~0_combout ))))
+
+	.dataa(\button_nor~input_o ),
+	.datab(\button_or~input_o ),
+	.datac(\button_and~input_o ),
+	.datad(\C_output~0_combout ),
+	.cin(gnd),
+	.combout(\C_output~1_combout ),
+	.cout());
+// synopsys translate_off
+defparam \C_output~1 .lut_mask = 16'hFC02;
+defparam \C_output~1 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+assign C_output = \C_output~output_o ;
+
+endmodule

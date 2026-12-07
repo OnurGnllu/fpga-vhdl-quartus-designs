@@ -1,0 +1,14 @@
+vendor_name = ModelSim
+source_file = 1, C:/Kisisel/Belgelerim/Yazilimlar/GomuluKodCalismalarim/FPGA/half_adder/half_adder.vhd
+source_file = 1, C:/Kisisel/Belgelerim/Yazilimlar/GomuluKodCalismalarim/FPGA/half_adder/db/half_adder.cbx.xml
+source_file = 1, c:/altera/13.1/quartus/libraries/vhdl/ieee/prmtvs_b.vhd
+source_file = 1, c:/altera/13.1/quartus/libraries/vhdl/ieee/prmtvs_p.vhd
+source_file = 1, c:/altera/13.1/quartus/libraries/vhdl/ieee/timing_b.vhd
+source_file = 1, c:/altera/13.1/quartus/libraries/vhdl/ieee/timing_p.vhd
+design_name = half_adder
+instance = comp, \Sum_output~output\, Sum_output~output, half_adder, 1
+instance = comp, \Carry_output~output\, Carry_output~output, half_adder, 1
+instance = comp, \A_input~input\, A_input~input, half_adder, 1
+instance = comp, \B_input~input\, B_input~input, half_adder, 1
+instance = comp, \Sum_output~0\, Sum_output~0, half_adder, 1
+instance = comp, \Carry_output~0\, Carry_output~0, half_adder, 1

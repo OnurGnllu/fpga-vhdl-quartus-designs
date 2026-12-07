@@ -1,0 +1,32 @@
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity nbitAdder is
+  port (
+    x : in std_logic_vector(15 downto 0);
+    y : in std_logic_vector(15 downto 0);
+    c_in : in std_logic;
+    s : out std_logic_vector(15 downto 0);
+    c_out : out std_logic
+  );
+end toplayıcı;
+
+architecture Behavioral of nbitAdder is
+
+begin
+
+  -- 16 bitlik toplama işlemini gerçekleştiren alt devre
+  process (x, y, c_in)
+  begin
+    s <= (others => '0');
+    for i in 0 to 15 loop
+      s(i) <= x(i) + y(i) + c_in;
+      if (s(i) > '1') then
+        c_out <= '1';
+      else
+        c_out <= '0';
+      end if;
+    end loop;
+  end process;
+
+end Behavioral;

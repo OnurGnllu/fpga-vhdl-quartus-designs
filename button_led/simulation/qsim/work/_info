@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Kisisel\Belgelerim\Yazilimlar\GomuluKodCalismalarim\FPGA\button_led\simulation\qsim
+vbutton_led
+Z1 I0Ne9hbc^Nf74<@eSG4W5S2
+Z2 V1eGiA2T2X3Df:oVgJoT9m1
+Z3 dC:\Kisisel\Belgelerim\Yazilimlar\GomuluKodCalismalarim\FPGA\button_led\simulation\qsim
+Z4 w1704060164
+Z5 8button_led.vo
+Z6 Fbutton_led.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|button_led.vo|
+Z9 o-work work -O0
+!i10b 1
+Z10 !s100 N9h7hPjHWK[HZn6K=;1E:1
+!s85 0
+Z11 !s108 1704060164.971000
+Z12 !s107 button_led.vo|
+!s101 -O0
+vbutton_led_vlg_check_tst
+!i10b 1
+!s100 7H::P?Jm_N^1Ta:PBb?=93
+IM<4C=CMZ:bb_g3M0=e:5d2
+V_zBKFVR_bP@174LYM`S`B0
+R3
+R4
+Z13 8Waveform.vwf.vt
+Z14 FWaveform.vwf.vt
+L0 61
+R7
+r1
+!s85 0
+31
+Z15 !s108 1704060165.000000
+Z16 !s107 Waveform.vwf.vt|
+Z17 !s90 -work|work|Waveform.vwf.vt|
+!s101 -O0
+R9
+vbutton_led_vlg_sample_tst
+!i10b 1
+!s100 DXV]4cG8e1g?`Kk8;kU7_0
+IM1i6=RmW_b[jKik_0a[zL1
+VZ@Tgm]ebZTXXAXjKWP@;U3
+R3
+R4
+R13
+R14
+L0 29
+R7
+r1
+!s85 0
+31
+R15
+R16
+R17
+!s101 -O0
+R9
+vbutton_led_vlg_vec_tst
+!i10b 1
+!s100 mma1LZc^IPA2Bi^nBj_^:1
+IU:5TfeK2cDGLV^0GaYJc93
+Z18 VF]`Yj50KnNZ<PaM6@Sf4o3
+R3
+R4
+R13
+R14
+L0 255
+R7
+r1
+!s85 0
+31
+R15
+R16
+R17
+!s101 -O0
+R9

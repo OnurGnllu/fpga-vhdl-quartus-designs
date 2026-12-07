@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="arithmetic_logic_unit">
+		<CBX_INST_ENTRY INSTANCE_NAME="|arithmetic_logic_unit|mod_Calc:mod_Calc1|lpm_divide:Mod0" CBX_FILE_NAME="lpm_divide_igm.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|arithmetic_logic_unit|nbitMultiplexer:nbitMultiplexer1|lpm_mult:Mult0|mult_1ht:auto_generated|alt_mac_out:mac_out2" CBX_FILE_NAME="mac_out_kv82.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|arithmetic_logic_unit|nbitDivider:nbitDivider1|lpm_divide:Div0" CBX_FILE_NAME="lpm_divide_fom.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|arithmetic_logic_unit|nbitMultiplexer:nbitMultiplexer1|lpm_mult:Mult0" CBX_FILE_NAME="mult_1ht.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|arithmetic_logic_unit|nbitMultiplexer:nbitMultiplexer1|lpm_mult:Mult0|mult_1ht:auto_generated|alt_mac_mult:mac_mult1" CBX_FILE_NAME="mac_mult_r2h1.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

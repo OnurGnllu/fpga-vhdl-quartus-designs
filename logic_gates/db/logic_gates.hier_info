@@ -1,0 +1,13 @@
+|logic_gates
+A_input => C_output.IN0
+A_input => C_output.IN0
+A_input => C_output.IN0
+B_input => C_output.IN1
+B_input => C_output.IN1
+B_input => C_output.IN1
+C_output <= C_output.DB_MAX_OUTPUT_PORT_TYPE
+button_and => C_output.OUTPUTSELECT
+button_or => C_output.OUTPUTSELECT
+button_nor => C_output.OUTPUTSELECT
+
+

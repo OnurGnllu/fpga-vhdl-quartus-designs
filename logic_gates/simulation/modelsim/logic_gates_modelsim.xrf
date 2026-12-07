@@ -1,0 +1,16 @@
+vendor_name = ModelSim
+source_file = 1, C:/Kisisel/Belgelerim/Yazilimlar/GomuluKodCalismalarim/FPGA/logic_gates/logic_gates.vhd
+source_file = 1, C:/Kisisel/Belgelerim/Yazilimlar/GomuluKodCalismalarim/FPGA/logic_gates/db/logic_gates.cbx.xml
+source_file = 1, c:/altera/13.1/quartus/libraries/vhdl/ieee/prmtvs_b.vhd
+source_file = 1, c:/altera/13.1/quartus/libraries/vhdl/ieee/prmtvs_p.vhd
+source_file = 1, c:/altera/13.1/quartus/libraries/vhdl/ieee/timing_b.vhd
+source_file = 1, c:/altera/13.1/quartus/libraries/vhdl/ieee/timing_p.vhd
+design_name = logic_gates
+instance = comp, \C_output~output\, C_output~output, logic_gates, 1
+instance = comp, \button_nor~input\, button_nor~input, logic_gates, 1
+instance = comp, \button_or~input\, button_or~input, logic_gates, 1
+instance = comp, \button_and~input\, button_and~input, logic_gates, 1
+instance = comp, \A_input~input\, A_input~input, logic_gates, 1
+instance = comp, \B_input~input\, B_input~input, logic_gates, 1
+instance = comp, \C_output~0\, C_output~0, logic_gates, 1
+instance = comp, \C_output~1\, C_output~1, logic_gates, 1

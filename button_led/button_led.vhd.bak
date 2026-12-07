@@ -1,0 +1,12 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+
+entity button_led is
+    Port ( button1 	 : in STD_LOGIC;
+           button2 	 : in STD_LOGIC;
+           led1		 : out STD_LOGIC;
+			  button_all : out STD_LOGIC_VECTOR(3 TO 8);
+			  led_all 	 : out STD_LOGIC_VECTOR(3 TO 8);
+			 );
+end button_led;

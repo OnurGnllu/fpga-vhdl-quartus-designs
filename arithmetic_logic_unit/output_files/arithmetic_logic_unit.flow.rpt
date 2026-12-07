@@ -1,0 +1,149 @@
+Flow report for arithmetic_logic_unit
+Mon Jan 22 14:49:01 2024
+Quartus II 64-Bit Version 13.1.0 Build 162 10/23/2013 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Flow Summary
+  3. Flow Settings
+  4. Flow Non-Default Global Settings
+  5. Flow Elapsed Time
+  6. Flow OS Summary
+  7. Flow Log
+  8. Flow Messages
+  9. Flow Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++---------------------------------------------------------------------------------+
+; Flow Summary                                                                    ;
++------------------------------------+--------------------------------------------+
+; Flow Status                        ; Successful - Mon Jan 22 14:49:01 2024      ;
+; Quartus II 64-Bit Version          ; 13.1.0 Build 162 10/23/2013 SJ Web Edition ;
+; Revision Name                      ; arithmetic_logic_unit                      ;
+; Top-level Entity Name              ; arithmetic_logic_unit                      ;
+; Family                             ; Cyclone IV GX                              ;
+; Total logic elements               ; 1,017 / 21,280 ( 5 % )                     ;
+;     Total combinational functions  ; 1,017 / 21,280 ( 5 % )                     ;
+;     Dedicated logic registers      ; 0 / 21,280 ( 0 % )                         ;
+; Total registers                    ; 0                                          ;
+; Total pins                         ; 54 / 167 ( 32 % )                          ;
+; Total virtual pins                 ; 0                                          ;
+; Total memory bits                  ; 0 / 774,144 ( 0 % )                        ;
+; Embedded Multiplier 9-bit elements ; 0 / 80 ( 0 % )                             ;
+; Total GXB Receiver Channel PCS     ; 0 / 4 ( 0 % )                              ;
+; Total GXB Receiver Channel PMA     ; 0 / 4 ( 0 % )                              ;
+; Total GXB Transmitter Channel PCS  ; 0 / 4 ( 0 % )                              ;
+; Total GXB Transmitter Channel PMA  ; 0 / 4 ( 0 % )                              ;
+; Total PLLs                         ; 0 / 4 ( 0 % )                              ;
+; Device                             ; EP4CGX22CF19C6                             ;
+; Timing Models                      ; Final                                      ;
++------------------------------------+--------------------------------------------+
+
+
++-------------------------------------------+
+; Flow Settings                             ;
++-------------------+-----------------------+
+; Option            ; Setting               ;
++-------------------+-----------------------+
+; Start date & time ; 01/22/2024 14:42:49   ;
+; Main task         ; Compilation           ;
+; Revision Name     ; arithmetic_logic_unit ;
++-------------------+-----------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                                       ;
++-------------------------------------+-------------------------------------------------------------------+---------------+-------------+----------------+
+; Assignment Name                     ; Value                                                             ; Default Value ; Entity Name ; Section Id     ;
++-------------------------------------+-------------------------------------------------------------------+---------------+-------------+----------------+
+; COMPILER_SIGNATURE_ID               ; 71072258563600.170592376908952                                    ; --            ; --          ; --             ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST     ; On                                                                ; --            ; --          ; eda_simulation ;
+; EDA_NETLIST_WRITER_OUTPUT_DIR       ; C:/Users/argestaj1/Desktop/arithmetic_logic_unit/simulation/qsim/ ; --            ; --          ; eda_simulation ;
+; EDA_OUTPUT_DATA_FORMAT              ; Verilog Hdl                                                       ; --            ; --          ; eda_simulation ;
+; EDA_SIMULATION_TOOL                 ; ModelSim-Altera (Verilog)                                         ; <None>        ; --          ; --             ;
+; PARTITION_COLOR                     ; 16764057                                                          ; --            ; --          ; Top            ;
+; PARTITION_FITTER_PRESERVATION_LEVEL ; PLACEMENT_AND_ROUTING                                             ; --            ; --          ; Top            ;
+; PARTITION_NETLIST_TYPE              ; SOURCE                                                            ; --            ; --          ; Top            ;
+; PROJECT_OUTPUT_DIRECTORY            ; output_files                                                      ; --            ; --          ; --             ;
++-------------------------------------+-------------------------------------------------------------------+---------------+-------------+----------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Flow Elapsed Time                                                                                                             ;
++---------------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Module Name               ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
++---------------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Analysis & Synthesis      ; 00:00:10     ; 1.0                     ; 4744 MB             ; 00:00:11                           ;
+; Fitter                    ; 00:00:16     ; 1.2                     ; 5468 MB             ; 00:00:18                           ;
+; Assembler                 ; 00:00:02     ; 1.0                     ; 4657 MB             ; 00:00:02                           ;
+; TimeQuest Timing Analyzer ; 00:00:05     ; 1.0                     ; 4706 MB             ; 00:00:05                           ;
+; EDA Netlist Writer        ; 00:00:01     ; 1.0                     ; 4613 MB             ; 00:00:01                           ;
+; EDA Netlist Writer        ; 00:00:01     ; 1.0                     ; 4625 MB             ; 00:00:01                           ;
+; EDA Netlist Writer        ; 00:00:00     ; 1.0                     ; 4625 MB             ; 00:00:01                           ;
+; EDA Netlist Writer        ; 00:00:01     ; 1.0                     ; 4625 MB             ; 00:00:01                           ;
+; EDA Netlist Writer        ; 00:00:01     ; 1.0                     ; 4625 MB             ; 00:00:01                           ;
+; EDA Netlist Writer        ; 00:00:01     ; 1.0                     ; 4625 MB             ; 00:00:01                           ;
+; EDA Netlist Writer        ; 00:00:01     ; 1.0                     ; 4625 MB             ; 00:00:01                           ;
+; Total                     ; 00:00:39     ; --                      ; --                  ; 00:00:43                           ;
++---------------------------+--------------+-------------------------+---------------------+------------------------------------+
+
+
++----------------------------------------------------------------------------------------+
+; Flow OS Summary                                                                        ;
++---------------------------+------------------+-----------+------------+----------------+
+; Module Name               ; Machine Hostname ; OS Name   ; OS Version ; Processor type ;
++---------------------------+------------------+-----------+------------+----------------+
+; Analysis & Synthesis      ; MAMURARFESTAJ1   ; Windows 7 ; 6.2        ; x86_64         ;
+; Fitter                    ; MAMURARFESTAJ1   ; Windows 7 ; 6.2        ; x86_64         ;
+; Assembler                 ; MAMURARFESTAJ1   ; Windows 7 ; 6.2        ; x86_64         ;
+; TimeQuest Timing Analyzer ; MAMURARFESTAJ1   ; Windows 7 ; 6.2        ; x86_64         ;
+; EDA Netlist Writer        ; MAMURARFESTAJ1   ; Windows 7 ; 6.2        ; x86_64         ;
+; EDA Netlist Writer        ; MAMURARFESTAJ1   ; Windows 7 ; 6.2        ; x86_64         ;
+; EDA Netlist Writer        ; MAMURARFESTAJ1   ; Windows 7 ; 6.2        ; x86_64         ;
+; EDA Netlist Writer        ; MAMURARFESTAJ1   ; Windows 7 ; 6.2        ; x86_64         ;
+; EDA Netlist Writer        ; MAMURARFESTAJ1   ; Windows 7 ; 6.2        ; x86_64         ;
+; EDA Netlist Writer        ; MAMURARFESTAJ1   ; Windows 7 ; 6.2        ; x86_64         ;
+; EDA Netlist Writer        ; MAMURARFESTAJ1   ; Windows 7 ; 6.2        ; x86_64         ;
++---------------------------+------------------+-----------+------------+----------------+
+
+
+------------
+; Flow Log ;
+------------
+quartus_map --read_settings_files=on --write_settings_files=off arithmetic_logic_unit -c arithmetic_logic_unit
+quartus_fit --read_settings_files=off --write_settings_files=off arithmetic_logic_unit -c arithmetic_logic_unit
+quartus_asm --read_settings_files=off --write_settings_files=off arithmetic_logic_unit -c arithmetic_logic_unit
+quartus_sta arithmetic_logic_unit -c arithmetic_logic_unit
+quartus_eda --read_settings_files=off --write_settings_files=off arithmetic_logic_unit -c arithmetic_logic_unit
+quartus_eda --gen_testbench --check_outputs=on --tool=modelsim_oem --format=verilog arithmetic_logic_unit -c arithmetic_logic_unit --vector_source=C:/Users/argestaj1/Desktop/arithmetic_logic_unit/Waveform.vwf --testbench_file=C:/Users/argestaj1/Desktop/arithmetic_logic_unit/simulation/qsim/Waveform.vwf.vt
+quartus_eda --functional=on --flatten_buses=off --simulation=on --tool=modelsim_oem --format=verilog --output_directory=C:/Users/argestaj1/Desktop/arithmetic_logic_unit/simulation/qsim/ arithmetic_logic_unit -c arithmetic_logic_unit
+quartus_eda --gen_testbench --check_outputs=on --tool=modelsim_oem --format=verilog arithmetic_logic_unit -c arithmetic_logic_unit --vector_source=C:/Users/argestaj1/Desktop/arithmetic_logic_unit/Waveform.vwf --testbench_file=C:/Users/argestaj1/Desktop/arithmetic_logic_unit/simulation/qsim/Waveform.vwf.vt
+quartus_eda --functional=on --flatten_buses=off --simulation=on --tool=modelsim_oem --format=verilog --output_directory=C:/Users/argestaj1/Desktop/arithmetic_logic_unit/simulation/qsim/ arithmetic_logic_unit -c arithmetic_logic_unit
+quartus_eda --gen_testbench --check_outputs=on --tool=modelsim_oem --format=verilog arithmetic_logic_unit -c arithmetic_logic_unit --vector_source=C:/Users/argestaj1/Desktop/arithmetic_logic_unit/Waveform.vwf --testbench_file=C:/Users/argestaj1/Desktop/arithmetic_logic_unit/simulation/qsim/Waveform.vwf.vt
+quartus_eda --functional=on --flatten_buses=off --simulation=on --tool=modelsim_oem --format=verilog --output_directory=C:/Users/argestaj1/Desktop/arithmetic_logic_unit/simulation/qsim/ arithmetic_logic_unit -c arithmetic_logic_unit
+
+
+
